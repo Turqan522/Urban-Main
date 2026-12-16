@@ -1,5 +1,5 @@
 /* Cache the app shell, never API responses or mutations. Snapshot and queue live in the app. */
-const CACHE = "urban-crisis-shell-v2";
+const CACHE = "urban-crisis-shell-v3";
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(["/", "/manifest.json", "/favicon.svg", "/icon-192.png", "/icon-512.png"])).then(() => self.skipWaiting()));
 });
@@ -27,3 +27,4 @@ self.addEventListener("fetch", event => {
     })));
   }
 });
+

@@ -1,5 +1,11 @@
 # Urban Crisis & Crowd Evacuation Engine
 
+## Təxliyə məşqi
+
+**[İnteraktiv məşqi aç](https://turqan522.github.io/Urban-Main/lab/)** · [Dizayn və bazar araşdırması](docs/ROUTE_LAB.md)
+
+Məşq 16 başlanğıc nöqtəsi, yol bağlanması, məntəqə doluluğu və maneəsiz marşrutları sınaqdan keçirməyə imkan verir. Nümunə məlumatları brauzerdə emal olunur. Real naviqasiya və SOS xidməti üçün nəzərdə tutulmayıb.
+
 ## Canlı sayt
 
 **[Proqramı aç — Urban Main](https://urban-main.turqan522.workers.dev)**
@@ -169,3 +175,4 @@ Vətəndaş modulunda Gmail və ya digər e-poçt ünvanı və şəxsi şifrə i
 ### Panelə giriş
 
 Əsas ünvan vətəndaş modulunu açır. Dispetçer və administrator üçün ayrıca giriş ünvanı `/?panel=dispatch`-dir. Təsdiqlənmiş operatorlar öz hesab adları və şifrələri ilə buradan daxil ola, sonra vətəndaş görünüşünə keçib geri qayıda bilər. Adi vətəndaşların ekranında dispetçer menyusu göstərilmir; əməliyyatlar serverdə rol ilə qorunur.
+

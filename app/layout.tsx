@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "leaflet/dist/leaflet.css";
 import "./globals.css";
+import "./urban.css";
 
 export const metadata: Metadata = {
   manifest: "/manifest.json",
@@ -32,3 +33,4 @@ export default function RootLayout({
     </html>
   );
 }
+
