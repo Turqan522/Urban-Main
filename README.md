@@ -1,10 +1,17 @@
 # Urban Crisis & Crowd Evacuation Engine
 
-## Təxliyə məşqi
+## Urban Crisis · Təlimçi üçün sürətli başlanğıc
 
-**[İnteraktiv məşqi aç](https://turqan522.github.io/Urban-Main/lab/)** · [Dizayn və bazar araşdırması](docs/ROUTE_LAB.md)
+**[Üç addımlı təqdimatı aç](https://turqan522.github.io/Urban-Main/lab/#tour)** · [Qrup və fərdi məşq](https://turqan522.github.io/Urban-Main/lab/) · [Bazar araşdırması və pilot planı](docs/ROUTE_LAB.md)
 
-Məşq 16 başlanğıc nöqtəsi, yol bağlanması, məntəqə doluluğu və maneəsiz marşrutları sınaqdan keçirməyə imkan verir. Nümunə məlumatları brauzerdə emal olunur. Real naviqasiya və SOS xidməti üçün nəzərdə tutulmayıb.
+960 iştirakçıdan 64 nəfərə maneəsiz yol lazımdır. Bir məntəqə dolanda 144 nəfərə yer çatmır. Ehtiyat məntəqəni açın, son çatma vaxtına baxın və nəticəni hesabatda müqayisə edin.
+
+- **Qrup məşqi** 1–2 000 iştirakçını nümunə şəbəkədə bölür. Hərəkəti başlatmaq, dayandırmaq, müəyyən vaxtı və məntəqəni seçmək mümkündür.
+- **Fərdi marşrut** vaxt və doluluğa görə müqayisə, seçilmiş nöqtələr və ailə məşq planı təklif edir.
+- **Paylaşma və hesabat** QR, parametr linki, CSV və çapdan PDF imkanı verir. Qeydlər həmin cihazda qalır.
+- **Oflayn məşq** ilk yükləmədən sonra brauzerdə hazırlıq bildirişi göründükdə mümkündür.
+
+Məşq tədris simulyasiyasıdır. Əsl naviqasiya, təxliyə planının təsdiqi və real SOS xidməti üçün istifadə edilməməlidir.
 
 ## Canlı sayt
 

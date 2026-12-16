@@ -6,7 +6,7 @@ export const DEFAULT_CONFIG = {
   routeLimit: 90,
   alertLimit: 95,
 };
-export function seed(now = Date.now()): State {
+export function seed(now = Date.now(), auditId: string = crypto.randomUUID()): State {
   const names = ["İçərişəhər", "Sahil", "Nəsimi", "Nərimanov"];
   const nodes: Node[] = [];
   const labels = [
@@ -164,7 +164,7 @@ export function seed(now = Date.now()): State {
     ],
     audit: [
       {
-        id: crypto.randomUUID(),
+        id: auditId,
         at: now,
         action: "START",
         detail:
